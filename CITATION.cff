@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite Iulian Robert Andrei for this result. Claude (Anthropic) assisted with the search, the programs and the Lean proof."
+title: "A 68-digit four-term arithmetic progression of coprime powerful numbers (WCNT 023:03)"
+authors:
+  - family-names: "Andrei"
+    given-names: "Iulian Robert"
+    affiliation: "Independent researcher, Bucharest, Romania"
+    email: "andreiiulianrobert@gmail.com"
+    website: "https://github.com/IulianRobert94"
+repository-code: "https://github.com/IulianRobert94/walsh-wcnt-023-03"
+version: "1.0.0"
+date-released: "2026-12-01"
